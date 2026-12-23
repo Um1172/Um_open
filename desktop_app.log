@@ -1,0 +1,1155 @@
+2026-12-23 00:21:10,147 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 00:21:16,220 [INFO] root: Using default port 8000
+2026-12-23 00:21:16,485 [INFO] uvicorn.error: Started server process [33876]
+2026-12-23 00:21:16,485 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 00:21:16,492 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 00:21:16,493 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 00:21:16,878 [INFO] root: Embedded server ready at http://127.0.0.1:8000
+2026-12-23 00:21:16,880 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 00:21:19,428 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 00:21:19,436 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 00:21:19,444 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 00:21:21,307 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 00:21:21,311 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 00:21:21,315 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 00:21:40,662 [INFO] root: Window closed event received
+2026-12-23 00:21:40,663 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-23 00:21:40,691 [INFO] uvicorn.error: Shutting down
+2026-12-23 00:21:43,012 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-23 00:21:43,012 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-23 00:21:43,012 [INFO] uvicorn.error: Finished server process [33876]
+2026-12-23 17:16:12,206 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 17:16:18,105 [INFO] root: Using default port 8000
+2026-12-23 17:16:18,341 [INFO] uvicorn.error: Started server process [28384]
+2026-12-23 17:16:18,341 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 17:16:18,346 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 17:16:18,347 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 17:16:18,754 [INFO] root: Embedded server ready at http://127.0.0.1:8000
+2026-12-23 17:16:18,756 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 17:16:21,350 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 17:16:21,355 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 17:16:21,358 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 17:16:23,425 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 17:16:23,430 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 17:16:23,440 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:14:08,799 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:14:08,803 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:14:08,808 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:14:13,654 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:14:27,521 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:14:28,180 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:14:34,894 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:14:35,583 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 20:14:35,593 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 20:14:35,604 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:15:07,702 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:15:20,648 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:15:21,212 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:15:32,581 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:15:33,251 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:16:13,979 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:16:13,985 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:16:13,987 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:16:14,698 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:16:49,255 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:16:49,261 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:16:49,264 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:16:49,995 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:17:24,678 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:17:24,683 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:17:24,692 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:17:25,357 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:17:26,640 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Tokyo+weather+tomorrow&limit=1 200
+2026-12-23 20:17:26,913 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Tokyo%20weather%20tomorrow 200
+2026-12-23 20:17:27,577 [INFO] primp: response: https://search.yahoo.com/search;_ylt=ehfMU0MWumDpUhDWpxgTIixI;_ylu=h4iYhKf57x2e8wOEeInQ8L9tKkt45c0h4rq2npEPUfSvYvk?p=Tokyo+weather+tomorrow 200
+2026-12-23 20:17:28,705 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 20:17:28,859 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 20:17:29,817 [INFO] primp: response: https://www.mojeek.com/search?q=Tokyo+weather+tomorrow 200
+2026-12-23 20:17:30,742 [INFO] primp: response: https://search.brave.com/search?q=Tokyo+weather+tomorrow&source=web 200
+2026-12-23 20:17:30,805 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:20:03,905 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:20:03,910 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:20:03,919 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:20:05,150 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:20:13,215 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+[Degenerate Repeat Abort] Detected 3x consecutive phrase (161 chars); closing stream.
+2026-12-23 20:20:16,520 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:20:37,185 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:20:43,651 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:21:45,755 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:21:53,906 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:22:43,958 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:24:23,090 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:24:50,564 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:26:39,815 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:27:10,257 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:28:56,564 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:29:35,680 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+[Degenerate Repeat Abort] Detected 3x consecutive phrase (37 chars); closing stream.
+2026-12-23 20:29:40,275 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:30:07,191 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:31:45,510 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:32:26,082 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:32:35,627 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:33:01,868 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:34:46,372 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:35:07,186 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:35:10,710 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 20:35:10,715 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 20:35:10,740 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:35:23,576 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:35:55,940 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:36:01,287 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:41:30,142 [INFO] root: Window closed event received
+2026-12-23 20:41:30,144 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-23 20:41:30,171 [INFO] uvicorn.error: Shutting down
+2026-12-23 20:41:32,811 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-23 20:41:32,812 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-23 20:41:32,812 [INFO] uvicorn.error: Finished server process [28384]
+2026-12-23 20:43:56,317 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 20:43:57,572 [INFO] root: Using default port 8000
+2026-12-23 20:43:57,608 [INFO] uvicorn.error: Started server process [36972]
+2026-12-23 20:43:57,608 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 20:43:57,608 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 20:43:57,609 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 20:43:58,137 [INFO] root: Embedded server ready at http://127.0.0.1:8000
+2026-12-23 20:43:58,138 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 20:43:59,392 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:43:59,397 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:43:59,415 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:44:00,496 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:44:00,500 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:44:00,505 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:44:21,812 [INFO] root: Window closed event received
+2026-12-23 20:44:21,813 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-23 20:44:21,823 [INFO] uvicorn.error: Shutting down
+2026-12-23 20:44:24,363 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-23 20:44:24,363 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-23 20:44:24,363 [INFO] uvicorn.error: Finished server process [36972]
+2026-12-23 20:48:21,780 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 20:48:22,998 [INFO] root: Using default port 8000
+2026-12-23 20:48:22,998 [INFO] root: Single-source UI path: C:\anch\static\index.html
+2026-12-23 20:48:23,033 [INFO] uvicorn.error: Started server process [13000]
+2026-12-23 20:48:23,033 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 20:48:23,034 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 20:48:23,034 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 20:48:23,083 [INFO] root: Embedded server ready at http://127.0.0.1:8000 (window url=http://127.0.0.1:8000/?v=1798026196)
+2026-12-23 20:48:23,084 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 20:48:24,293 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:48:24,298 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:48:24,303 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:48:25,340 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:48:25,345 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:48:25,355 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:50:13,723 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:50:13,728 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:50:13,731 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:50:14,820 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:50:55,131 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:50:55,136 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:50:55,145 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:50:55,925 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:51:51,575 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:51:51,580 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:51:51,584 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:51:52,379 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 20:55:22,735 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:55:22,739 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 20:55:22,748 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 20:55:44,448 [INFO] root: Window closed event received
+2026-12-23 20:55:44,449 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-23 20:55:44,547 [INFO] uvicorn.error: Shutting down
+2026-12-23 20:55:47,001 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-23 20:55:47,001 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-23 20:55:47,001 [INFO] uvicorn.error: Finished server process [13000]
+2026-12-23 21:00:37,097 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 21:00:38,327 [INFO] root: Using default port 8000
+2026-12-23 21:00:38,327 [INFO] root: Single-source UI path: C:\anch\static\index.html
+2026-12-23 21:00:38,362 [INFO] uvicorn.error: Started server process [8508]
+2026-12-23 21:00:38,362 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 21:00:38,363 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 21:00:38,363 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 21:00:38,411 [INFO] root: Embedded server ready at http://127.0.0.1:8000 (window url=http://127.0.0.1:8000/?v=1798027160)
+2026-12-23 21:00:38,413 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 21:00:39,611 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:00:39,616 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:00:39,618 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:00:40,691 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:00:40,696 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:00:40,705 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:01:01,997 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:01:02,002 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:01:02,012 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:01:03,121 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:01:10,150 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:01:18,206 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:01:36,734 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:01:36,739 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:01:36,742 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:01:37,581 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:01:59,473 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%20electric%20power%20demand%20multiplier%20114 200
+2026-12-23 21:01:59,637 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036+electric+power+demand+multiplier+114&limit=1 200
+2026-12-23 21:02:00,179 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:02:00,362 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:02:01,354 [INFO] primp: response: https://www.mojeek.com/search?q=2036+electric+power+demand+multiplier+114 200
+2026-12-23 21:02:02,010 [INFO] primp: response: https://search.yahoo.com/search;_ylt=0hxdYoe56XIDOM78BIL-abh1;_ylu=w193Fm_anZcroeNkTI1RAjbyc9EWWUviW8qKOT0NARtg0rY?p=2036+electric+power+demand+multiplier+114 200
+2026-12-23 21:02:02,654 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:02:11,056 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:02:21,012 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=NB+Power+demand+multiplier+2036+electric+power+forecast&limit=1 200
+2026-12-23 21:02:21,289 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=NB%20Power%20demand%20multiplier%202036%20electric%20power%20forecast 200
+2026-12-23 21:02:21,698 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:02:22,281 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:02:22,466 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:02:24,130 [INFO] primp: response: https://search.yahoo.com/search;_ylt=dqsw0VKJq048aFZVZQjUBev8;_ylu=kF6-U55oq-xU6NlNRm3jMWMxyxU7zxNKdPzBA0158ebIKKA?p=NB+Power+demand+multiplier+2036+electric+power+forecast 200
+2026-12-23 21:02:24,749 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:02:31,420 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:02:38,651 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=NB%20Power%202036%20electric%20power%20demand%20multiplier 200
+2026-12-23 21:02:39,027 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=NB+Power+2036+electric+power+demand+multiplier&limit=1 200
+2026-12-23 21:02:39,849 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:02:40,925 [INFO] primp: response: https://www.mojeek.com/search?q=NB+Power+2036+electric+power+demand+multiplier 200
+2026-12-23 21:02:41,615 [INFO] primp: response: https://search.yahoo.com/search;_ylt=6LjdQgitMltEJb6cya8Cqlw4;_ylu=4oYC1BgWqR6XmVVcU7FzYvgSlbvlRHinTuBNU_FuM5avry4?p=NB+Power+2036+electric+power+demand+multiplier 200
+2026-12-23 21:02:42,973 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:02:51,135 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:02:57,971 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:03:21,191 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%20electric%20power%20demand%20multiplier%20forecast 200
+2026-12-23 21:03:21,598 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036+electric+power+demand+multiplier+forecast&limit=1 200
+2026-12-23 21:03:21,926 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:03:22,834 [INFO] primp: response: https://search.brave.com/search?q=2036+electric+power+demand+multiplier+forecast&source=web 200
+2026-12-23 21:03:22,894 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:03:30,728 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:03:38,104 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:03:41,116 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:03:51,927 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:04:01,763 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:04:24,685 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%20electric%20power%20demand%20multiplier%20forecast 200
+2026-12-23 21:04:24,794 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036+electric+power+demand+multiplier+forecast&limit=1 200
+2026-12-23 21:04:25,661 [INFO] primp: response: https://www.mojeek.com/search?q=2036+electric+power+demand+multiplier+forecast 200
+2026-12-23 21:04:25,903 [INFO] primp: response: https://search.brave.com/search?q=2036+electric+power+demand+multiplier+forecast&source=web 429
+2026-12-23 21:04:26,877 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:04:27,218 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:04:27,596 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:04:28,307 [INFO] primp: response: https://search.yahoo.com/search;_ylt=0hPr9LqJpWX0-p8y9NrOZz17;_ylu=_1IJFNPAmEvT2PRzg5Nn40vLlh_9xd0m626b4D4zUbNYxtI?p=2036+electric+power+demand+multiplier+forecast 200
+2026-12-23 21:04:29,140 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:04:40,439 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:04:46,018 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:04:56,190 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%20electric%20power%20demand%20multiplier%20114%20forecast 200
+2026-12-23 21:04:56,544 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036+electric+power+demand+multiplier+114+forecast&limit=1 200
+2026-12-23 21:04:57,504 [INFO] primp: response: https://www.mojeek.com/search?q=2036+electric+power+demand+multiplier+114+forecast 200
+2026-12-23 21:04:57,999 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:04:58,165 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:04:58,881 [INFO] primp: response: https://search.yahoo.com/search;_ylt=2luqBvjGmd1QyuY87RWWdeBd;_ylu=otcUotXsXfrBsdXG4ApSND3qflT9LXF5Rs8p8p5zVUJfZSc?p=2036+electric+power+demand+multiplier+114+forecast 200
+2026-12-23 21:04:59,549 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:05:10,723 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:05:20,065 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:06:31,444 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:06:31,449 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:06:31,452 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:06:32,318 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:06:43,962 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%20electric%20power%20demand%20multiplier%20forecast 200
+2026-12-23 21:06:44,314 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036+electric+power+demand+multiplier+forecast&limit=1 200
+2026-12-23 21:06:44,623 [INFO] primp: response: https://search.brave.com/search?q=2036+electric+power+demand+multiplier+forecast&source=web 200
+2026-12-23 21:06:44,677 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:06:50,796 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:07:00,339 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:17:35,291 [INFO] root: Window closed event received
+2026-12-23 21:17:35,292 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-23 21:17:35,317 [INFO] uvicorn.error: Shutting down
+2026-12-23 21:17:37,942 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-23 21:17:37,943 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-23 21:17:37,943 [INFO] uvicorn.error: Finished server process [8508]
+2026-12-23 21:21:33,988 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 21:21:35,222 [INFO] root: Using default port 8000
+2026-12-23 21:21:35,222 [INFO] root: Single-source UI path: C:\anch\static\index.html
+2026-12-23 21:21:35,256 [INFO] uvicorn.error: Started server process [28396]
+2026-12-23 21:21:35,256 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 21:21:35,257 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 21:21:35,257 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 21:21:35,303 [INFO] root: Embedded server ready at http://127.0.0.1:8000 (window url=http://127.0.0.1:8000/?v=1798028452)
+2026-12-23 21:21:35,305 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 21:21:36,538 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:21:36,543 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:21:36,547 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:21:37,618 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:21:37,622 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:21:37,632 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:21:59,536 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:21:59,540 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:21:59,559 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:22:00,615 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:22:06,437 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:22:12,461 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:22:22,897 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:22:31,766 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036%E5%B9%B4+%E6%97%A5%E6%9C%AC+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC&limit=1 200
+2026-12-23 21:22:32,060 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%E5%B9%B4%20%E6%97%A5%E6%9C%AC%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%20%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:22:32,736 [INFO] primp: response: https://search.yahoo.com/search;_ylt=LcV4f5ntzK8zX22f5TLuXx37;_ylu=3W32zat50DZxWu32jq6BizLbrXMMhzBJYhfWquicN-e5-ok?p=2036%E5%B9%B4+%E6%97%A5%E6%9C%AC+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:22:33,738 [INFO] primp: response: https://www.mojeek.com/search?q=2036%E5%B9%B4+%E6%97%A5%E6%9C%AC+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:22:34,178 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:22:34,316 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:22:35,363 [INFO] primp: response: https://search.brave.com/search?q=2036%E5%B9%B4+%E6%97%A5%E6%9C%AC+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC&source=web 200
+2026-12-23 21:22:35,435 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:22:53,220 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:22:58,768 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:23:07,016 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:23:38,856 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:23:38,860 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:23:38,870 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:23:39,654 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:23:56,504 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:24:25,134 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:24:49,614 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:25:14,572 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:25:14,576 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:25:14,585 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:25:31,157 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036%E5%B9%B4+%E6%97%A5%E6%9C%AC+%E9%9B%BB%E5%8A%9B+%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC&limit=1 200
+2026-12-23 21:25:31,464 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%E5%B9%B4%20%E6%97%A5%E6%9C%AC%20%E9%9B%BB%E5%8A%9B%20%E9%9C%80%E8%A6%81%20%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:25:32,129 [INFO] primp: response: https://search.yahoo.com/search;_ylt=wq0Afh4RysMxLEuEyVwm9Dto;_ylu=gGeJr-AhkvGwbtymVA4eY4wOCbmX5TBFSKSR6Ax-uILauGE?p=2036%E5%B9%B4+%E6%97%A5%E6%9C%AC+%E9%9B%BB%E5%8A%9B+%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:25:33,526 [INFO] primp: response: https://search.brave.com/search?q=2036%E5%B9%B4+%E6%97%A5%E6%9C%AC+%E9%9B%BB%E5%8A%9B+%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC&source=web 429
+2026-12-23 21:25:34,493 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:25:34,818 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:25:35,154 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:25:36,204 [INFO] primp: response: https://www.mojeek.com/search?q=2036%E5%B9%B4+%E6%97%A5%E6%9C%AC+%E9%9B%BB%E5%8A%9B+%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:25:36,584 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=electric+power+demand+multiplier+forecast+2036+Japan&limit=1 200
+2026-12-23 21:25:36,831 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=electric%20power%20demand%20multiplier%20forecast%202036%20Japan 200
+2026-12-23 21:25:37,552 [INFO] primp: response: https://search.yahoo.com/search;_ylt=uQpK1lTtv-4PFZqyjkTKQYrE;_ylu=ErRXyUCkbsKjKor3S7aE4ZWBF-08UmxFfvVhf8y7l5gHUVc?p=electric+power+demand+multiplier+forecast+2036+Japan 200
+2026-12-23 21:25:39,106 [INFO] primp: response: https://www.mojeek.com/search?q=electric+power+demand+multiplier+forecast+2036+Japan 200
+2026-12-23 21:25:40,076 [INFO] primp: response: https://search.brave.com/search?q=electric+power+demand+multiplier+forecast+2036+Japan&source=web 200
+2026-12-23 21:25:40,395 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:26:03,352 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+[Degenerate Repeat Abort] Detected 3x consecutive phrase (110 chars); closing stream.
+2026-12-23 21:26:07,400 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:26:18,070 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036+Japan+electric+power+demand+forecast&limit=1 200
+2026-12-23 21:26:18,340 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%20Japan%20electric%20power%20demand%20forecast 200
+2026-12-23 21:26:18,806 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:26:19,832 [INFO] primp: response: https://search.brave.com/search?q=2036+Japan+electric+power+demand+forecast&source=web 200
+2026-12-23 21:26:19,893 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:26:28,014 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:26:34,469 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:27:01,002 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036+Japan+electric+power+demand+forecast&limit=1 200
+2026-12-23 21:27:01,378 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%20Japan%20electric%20power%20demand%20forecast 200
+2026-12-23 21:27:02,181 [INFO] primp: response: https://www.mojeek.com/search?q=2036+Japan+electric+power+demand+forecast 200
+2026-12-23 21:27:03,092 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:27:03,413 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:27:03,750 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:27:04,300 [INFO] primp: response: https://search.brave.com/search?q=2036+Japan+electric+power+demand+forecast&source=web 200
+2026-12-23 21:27:04,360 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:27:44,343 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:29:24,282 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:29:32,340 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:29:42,115 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=2036+Japan+electricity+demand+forecast+multiplier+114&limit=1 200
+2026-12-23 21:29:42,373 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=2036%20Japan%20electricity%20demand%20forecast%20multiplier%20114 200
+2026-12-23 21:29:43,281 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:29:43,599 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:29:44,264 [INFO] primp: response: https://search.yahoo.com/search;_ylt=IysjAk8DU4W2xuB2Jo_wlh73;_ylu=3Jsut3BWGwCQ54edNZudosPuC43GKcpLP3-kbKmPl4P6wXo?p=2036+Japan+electricity+demand+forecast+multiplier+114 200
+2026-12-23 21:29:44,976 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:29:59,873 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:30:23,447 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:31:30,708 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:31:30,712 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:31:30,721 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:41:18,855 [INFO] root: Window closed event received
+2026-12-23 21:41:18,856 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-23 21:41:18,951 [INFO] uvicorn.error: Shutting down
+2026-12-23 21:46:50,977 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 21:46:55,739 [INFO] root: Using default port 8000
+2026-12-23 21:46:55,739 [INFO] root: Single-source UI path: C:\anch\static\index.html
+2026-12-23 21:46:55,928 [INFO] uvicorn.error: Started server process [30360]
+2026-12-23 21:46:55,928 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 21:46:55,932 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 21:46:55,933 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 21:46:56,010 [INFO] root: Embedded server ready at http://127.0.0.1:8000 (window url=http://127.0.0.1:8000/?v=1798029909)
+2026-12-23 21:46:56,012 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 21:46:57,751 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:46:57,756 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:46:57,760 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:46:59,065 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:46:59,070 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:46:59,078 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:47:14,341 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:47:14,347 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:47:14,356 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:47:15,347 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:47:26,600 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:47:52,227 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:47:52,231 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:47:52,242 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:48:05,756 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=TEPCO+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC&limit=1 200
+2026-12-23 21:48:06,051 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=TEPCO%202036%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:48:07,037 [INFO] primp: response: https://www.mojeek.com/search?q=TEPCO+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:48:07,373 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:48:07,672 [INFO] primp: response: https://search.brave.com/search?q=TEPCO+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC&source=web 429
+2026-12-23 21:48:08,395 [INFO] primp: response: https://search.yahoo.com/search;_ylt=v55VTO1QYpoSajMKhx97tPDP;_ylu=WvtflAkE6VcEcaYRUWHqP-8DlwaMBOa7AM4Zss43xj91FHk?p=TEPCO+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:48:09,425 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:48:09,429 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:48:09,444 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:48:26,578 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Search+TEPCO+website+for+%272036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27+or+%272036+forecast%27+under+the+Electricity+Forecast+section.&limit=1 200
+2026-12-23 21:48:26,603 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Search%20TEPCO%20website%20for%20%272036%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%20or%20%272036%20forecast%27%20under%20the%20Electricity%20Forecast%20section. 200
+2026-12-23 21:48:26,974 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:48:27,702 [INFO] primp: response: https://search.yahoo.com/search;_ylt=c1iJ5AcNqRrWRHbdElhRn8qx;_ylu=Jp43NFe9SlNQXStGODgkVDwtJB947HD4m34zNj_AWcVx_c4?p=Search+TEPCO+website+for+%272036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27+or+%272036+forecast%27+under+the+Electricity+Forecast+section. 200
+2026-12-23 21:48:28,654 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:48:28,657 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:48:28,667 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:48:56,979 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Search+TEPCO+site+for+%272036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27+or+%272036+forecast%27+specifically+under+future+demand+projections.&limit=1 200
+2026-12-23 21:48:57,067 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Search%20TEPCO%20site%20for%20%272036%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%20or%20%272036%20forecast%27%20specifically%20under%20future%20demand%20projections. 200
+2026-12-23 21:48:57,384 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:48:58,278 [INFO] primp: response: https://search.brave.com/search?q=Search+TEPCO+site+for+%272036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27+or+%272036+forecast%27+specifically+under+future+demand+projections.&source=web 200
+2026-12-23 21:48:58,307 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:48:58,311 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:48:58,322 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:49:12,899 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:49:21,075 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:49:51,212 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:49:51,223 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:49:51,243 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:50:18,298 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=TEPCO+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC&limit=1 200
+2026-12-23 21:50:18,742 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=TEPCO%20%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%202036%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:50:19,084 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:50:19,353 [INFO] primp: response: https://search.brave.com/search?q=TEPCO+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC&source=web 429
+2026-12-23 21:50:20,291 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:50:20,626 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:50:21,637 [INFO] primp: response: https://www.mojeek.com/search?q=TEPCO+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:50:22,328 [INFO] primp: response: https://search.yahoo.com/search;_ylt=dTi0hCIOPXbZH9oGuSKte5Sr;_ylu=9SJZUB2dQWf3LROxIAeTrC9uiIvYHSw2lqHtO_EhwFKjbwY?p=TEPCO+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC 200
+2026-12-23 21:50:23,273 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:50:23,277 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:50:23,299 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:50:33,374 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:51:14,555 [INFO] root: Window closed event received
+2026-12-23 21:51:14,566 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-23 21:51:14,586 [INFO] uvicorn.error: Shutting down
+2026-12-23 21:51:17,193 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-23 21:51:17,194 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-23 21:51:17,194 [INFO] uvicorn.error: Finished server process [30360]
+2026-12-23 21:51:19,154 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 21:51:20,368 [INFO] root: Using default port 8000
+2026-12-23 21:51:20,368 [INFO] root: Single-source UI path: C:\anch\static\index.html
+2026-12-23 21:51:20,405 [INFO] uvicorn.error: Started server process [7224]
+2026-12-23 21:51:20,405 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 21:51:20,406 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 21:51:20,406 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 21:51:20,451 [INFO] root: Embedded server ready at http://127.0.0.1:8000 (window url=http://127.0.0.1:8000/?v=1798029909)
+2026-12-23 21:51:20,453 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 21:51:21,690 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:21,694 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:21,697 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:22,770 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:22,783 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:22,786 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:41,102 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:41,106 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:41,110 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 21:51:41,825 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:52:29,397 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:52:29,401 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:52:29,417 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:53:01,258 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=%5B%27TEPCO+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%27Japan+electricity+demand+2036+TEPCO%27%2C+%27site%3Atepco.jp+future+demand+2036%27%5D&limit=1 200
+2026-12-23 21:53:01,332 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%5B%27TEPCO%202036%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C%20%27Japan%20electricity%20demand%202036%20TEPCO%27%2C%20%27site%3Atepco.jp%20future%20demand%202036%27%5D 200
+2026-12-23 21:53:01,729 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:53:02,473 [INFO] primp: response: https://search.yahoo.com/search;_ylt=aeNJhZn_8Mts1v_WC06mfksj;_ylu=02WX5rz6ie0iCzlVJVJHBwaHt501RIAMZZy-2vwyQJXMKBA?p=%5B%27TEPCO+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%27Japan+electricity+demand+2036+TEPCO%27%2C+%27site%3Atepco.jp+future+demand+2036%27%5D 200
+2026-12-23 21:53:02,963 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:53:02,967 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:53:02,977 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:53:20,176 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Perform%20a%20targeted%20search%20on%20TEPCO%27s%20website%20%28e.g.%2C%20using%20keywords%20%272036%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C%20%272036%20%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27%2C%20or%20%27TEPCO%20future%20demand%202036%27%29%20to%20locate%20an%20official%20PDF%2C%20CSV%2C%20or%20page. 200
+2026-12-23 21:53:20,363 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Perform+a+targeted+search+on+TEPCO%27s+website+%28e.g.%2C+using+keywords+%272036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%272036+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27%2C+or+%27TEPCO+future+demand+2036%27%29+to+locate+an+official+PDF%2C+CSV%2C+or+page.&limit=1 200
+2026-12-23 21:53:21,290 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:53:21,623 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:53:21,911 [INFO] primp: response: https://search.brave.com/search?q=Perform+a+targeted+search+on+TEPCO%27s+website+%28e.g.%2C+using+keywords+%272036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%272036+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27%2C+or+%27TEPCO+future+demand+2036%27%29+to+locate+an+official+PDF%2C+CSV%2C+or+page.&source=web 429
+2026-12-23 21:53:22,926 [INFO] primp: response: https://www.mojeek.com/search?q=Perform+a+targeted+search+on+TEPCO%27s+website+%28e.g.%2C+using+keywords+%272036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%272036+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27%2C+or+%27TEPCO+future+demand+2036%27%29+to+locate+an+official+PDF%2C+CSV%2C+or+page. 200
+2026-12-23 21:53:23,655 [INFO] primp: response: https://search.yahoo.com/search;_ylt=VSC-EsHq2XTjAHPY9oo5IVbe;_ylu=t9poQRdfTvYHUdekE6z0M5YzRb1pPQhgLEA7A90YeTf8Zc0?p=Perform+a+targeted+search+on+TEPCO%27s+website+%28e.g.%2C+using+keywords+%272036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%272036+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27%2C+or+%27TEPCO+future+demand+2036%27%29+to+locate+an+official+PDF%2C+CSV%2C+or+page. 200
+2026-12-23 21:53:24,430 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:53:24,434 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:53:24,456 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:53:47,510 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Search%20TEPCO%20website%20using%20Japanese%20keywords%20%272036%E5%B9%B4%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%20or%20%272036%20%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27%20and%20look%20for%20PDF/CSV%20files. 200
+2026-12-23 21:53:47,665 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Search+TEPCO+website+using+Japanese+keywords+%272036%E5%B9%B4+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27+or+%272036+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27+and+look+for+PDF%2FCSV+files.&limit=1 200
+2026-12-23 21:53:48,166 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:53:48,330 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:53:49,376 [INFO] primp: response: https://www.mojeek.com/search?q=Search+TEPCO+website+using+Japanese+keywords+%272036%E5%B9%B4+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27+or+%272036+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27+and+look+for+PDF%2FCSV+files. 200
+2026-12-23 21:53:49,597 [INFO] primp: response: https://search.brave.com/search?q=Search+TEPCO+website+using+Japanese+keywords+%272036%E5%B9%B4+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27+or+%272036+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27+and+look+for+PDF%2FCSV+files.&source=web 429
+2026-12-23 21:53:50,367 [INFO] primp: response: https://search.yahoo.com/search;_ylt=Zx6lHU6h0COFnRH99ebIveNY;_ylu=fRdlJ5dW8ei5gXtqroMvOBX6c46kEVxarJIDmSelkFbKmSs?p=Search+TEPCO+website+using+Japanese+keywords+%272036%E5%B9%B4+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27+or+%272036+%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27+and+look+for+PDF%2FCSV+files. 200
+2026-12-23 21:53:50,918 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:53:50,922 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:53:50,932 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:54:02,855 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:54:49,224 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:54:49,227 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:54:49,238 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:55:03,136 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=TEPCO%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%202036%20site%3Atepco.co.jp%20OR%20%27future%20demand%27%20OR%20%27%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27 200
+2026-12-23 21:55:03,400 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=TEPCO+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC+2036+site%3Atepco.co.jp+OR+%27future+demand%27+OR+%27%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27&limit=1 200
+2026-12-23 21:55:03,869 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 21:55:04,923 [INFO] primp: response: https://www.mojeek.com/search?q=TEPCO+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC+2036+site%3Atepco.co.jp+OR+%27future+demand%27+OR+%27%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27 200
+2026-12-23 21:55:05,603 [INFO] primp: response: https://search.yahoo.com/search;_ylt=06lBx1dLaOERsPE3ymrNijeH;_ylu=2tiFYJxfxB23o1Q5nJuok8BZGC0IHDw6olEKTzshJl-gtvw?p=TEPCO+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC+2036+site%3Atepco.co.jp+OR+%27future+demand%27+OR+%27%E9%9C%80%E8%A6%81%E5%80%8D%E7%8E%87%27 200
+2026-12-23 21:55:06,100 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:55:06,104 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:55:06,115 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:55:22,435 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:55:28,896 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:55:54,190 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:55:54,193 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:55:54,209 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:56:09,408 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:56:16,579 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:57:24,501 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:57:24,505 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:57:24,519 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:57:48,833 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=%5B%27tepco+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%27japan+electricity+demand+2036+tepco%27%2C+%27site%3Atepco.co.jp+future+demand+2036%27%2C+%27TEPCO+forecast+2036%27%5D&limit=1 200
+2026-12-23 21:57:49,292 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%5B%27tepco%202036%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C%20%27japan%20electricity%20demand%202036%20tepco%27%2C%20%27site%3Atepco.co.jp%20future%20demand%202036%27%2C%20%27TEPCO%20forecast%202036%27%5D 200
+2026-12-23 21:57:50,215 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 21:57:50,559 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 21:57:50,792 [INFO] primp: response: https://search.brave.com/search?q=%5B%27tepco+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%27japan+electricity+demand+2036+tepco%27%2C+%27site%3Atepco.co.jp+future+demand+2036%27%2C+%27TEPCO+forecast+2036%27%5D&source=web 429
+2026-12-23 21:57:51,468 [INFO] primp: response: https://search.yahoo.com/search;_ylt=WBtD0VuRyn9Q0gIxOCgNObEM;_ylu=ASbkbClsvbAFC5Le6W8KU0XwoY-ugzglLGRGtE7XSNM1IS8?p=%5B%27tepco+2036+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E4%BA%88%E6%B8%AC%27%2C+%27japan+electricity+demand+2036+tepco%27%2C+%27site%3Atepco.co.jp+future+demand+2036%27%2C+%27TEPCO+forecast+2036%27%5D 200
+2026-12-23 21:57:51,946 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:57:51,950 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:57:51,965 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:58:17,602 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:59:00,366 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:59:00,370 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:59:00,387 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:59:07,620 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:59:07,631 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:59:07,644 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:59:44,130 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:59:44,133 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 21:59:44,151 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 21:59:59,306 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:00:36,920 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:00:36,923 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:00:36,939 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:00:53,789 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:00:53,792 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:00:53,811 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:01:30,794 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:01:32,008 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:01:32,012 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:01:32,027 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:02:21,979 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:02:21,983 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:02:22,000 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:03:11,581 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:04:06,743 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:04:06,747 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:04:06,757 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:04:38,337 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:06:18,205 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:06:18,209 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:06:18,224 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:06:59,915 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:07:48,939 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:07:48,943 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:07:48,954 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:08:17,020 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:08:17,023 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:08:17,034 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:08:46,954 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:08:56,589 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:09:40,550 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:09:40,553 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:09:40,564 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:10:03,790 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+[Degenerate Repeat Abort] Detected 3x consecutive phrase (46 chars); closing stream.
+2026-12-23 22:10:04,404 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:10:06,070 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:10:06,073 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:10:06,088 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:10:28,892 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:10:47,493 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:10:49,959 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:10:55,933 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:10:55,938 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:10:55,947 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:11:22,979 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:11:27,433 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:11:27,437 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:11:27,451 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:12:17,209 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:12:17,212 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:12:17,223 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:13:06,968 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:13:48,630 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:13:48,633 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:13:48,643 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:14:09,533 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:15:26,435 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:15:26,729 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:15:26,746 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:15:46,592 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:15:46,596 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:15:46,612 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:16:14,116 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:16:29,145 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:16:29,149 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:16:29,165 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:16:46,656 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:16:48,473 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:16:48,476 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:16:48,492 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:17:12,006 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:17:12,009 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:17:12,025 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:17:26,551 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:18:36,722 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:18:36,726 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:18:36,736 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:18:57,047 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:18:59,249 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:18:59,252 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:18:59,269 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:19:27,378 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:19:34,951 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:20:05,931 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:20:05,935 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:20:05,950 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:20:37,578 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:22:16,636 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:22:16,640 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:22:16,651 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:22:52,429 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:23:54,001 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:23:54,003 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:23:54,037 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:24:15,228 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:25:54,539 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:25:54,543 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:25:54,560 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:26:26,424 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:27:09,703 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:27:09,712 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:27:09,740 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:27:55,273 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+[Degenerate Repeat Abort] Detected 3x consecutive phrase (181 chars); closing stream.
+2026-12-23 22:27:58,679 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:28:00,937 [INFO] root: Window closed event received
+2026-12-23 22:28:00,957 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-23 22:28:01,009 [INFO] uvicorn.error: Shutting down
+2026-12-23 22:28:01,121 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-23 22:28:01,121 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-23 22:28:01,121 [INFO] uvicorn.error: Finished server process [7224]
+2026-12-23 22:28:01,122 [INFO] root: Embedded server shutdown complete
+2026-12-23 22:28:10,943 [INFO] root: Starting CrystalLM desktop app (base_dir=C:\anch)
+2026-12-23 22:28:15,214 [INFO] root: Using default port 8000
+2026-12-23 22:28:15,215 [INFO] root: Single-source UI path: C:\anch\static\index.html
+2026-12-23 22:28:15,397 [INFO] uvicorn.error: Started server process [32076]
+2026-12-23 22:28:15,397 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-23 22:28:15,402 [INFO] uvicorn.error: Application startup complete.
+2026-12-23 22:28:15,403 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-23 22:28:15,457 [INFO] root: Embedded server ready at http://127.0.0.1:8000 (window url=http://127.0.0.1:8000/?v=1798029909)
+2026-12-23 22:28:15,459 [INFO] root: Launching Edge WebView2 window (1440x900, min 960x640, storage=C:\anch\.webview_data)
+2026-12-23 22:28:17,089 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 22:28:17,094 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 22:28:17,097 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 22:28:18,460 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 22:28:18,464 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 22:28:18,469 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 22:29:05,025 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 22:29:05,031 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 22:29:05,034 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 22:29:06,814 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:29:48,860 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:29:48,865 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:29:48,875 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:30:10,369 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=%5B%27Japan+electricity+demand+2036+forecast%27%2C+%272036+Japan+power+consumption+projection%27%2C+%27%E6%97%A5%E6%9C%AC+2036+%E5%B9%B4+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC%27%5D&limit=1 200
+2026-12-23 22:30:10,715 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%5B%27Japan%20electricity%20demand%202036%20forecast%27%2C%20%272036%20Japan%20power%20consumption%20projection%27%2C%20%27%E6%97%A5%E6%9C%AC%202036%20%E5%B9%B4%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%20%E4%BA%88%E6%B8%AC%27%5D 200
+2026-12-23 22:30:11,413 [INFO] primp: response: https://search.yahoo.com/search;_ylt=HfdjPNKCpivMTgg2NVNJvPEl;_ylu=rdgWCSQ2dj9s8rqKwzR_bbWUe5wuftXdJhkeb9bkJAMmULQ?p=%5B%27Japan+electricity+demand+2036+forecast%27%2C+%272036+Japan+power+consumption+projection%27%2C+%27%E6%97%A5%E6%9C%AC+2036+%E5%B9%B4+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC%27%5D 200
+2026-12-23 22:30:12,719 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:30:12,723 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:30:12,731 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:30:57,023 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Locate+Japan+Electric+Power+Company+or+Ministry+of+Economy%2C+Trade+and+Industry+%28METI%29+official+forecast+for+2036+electricity+demand.&limit=1 200
+2026-12-23 22:30:57,372 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Locate%20Japan%20Electric%20Power%20Company%20or%20Ministry%20of%20Economy%2C%20Trade%20and%20Industry%20%28METI%29%20official%20forecast%20for%202036%20electricity%20demand. 200
+2026-12-23 22:30:58,109 [INFO] primp: response: https://search.yahoo.com/search;_ylt=4DYwigcA5C-Pj8SaygI2SJ8r;_ylu=0TWbTozfs1qW07k8q-SgcN3ZJumX66R-ie5r0xoshGVez14?p=Locate+Japan+Electric+Power+Company+or+Ministry+of+Economy%2C+Trade+and+Industry+%28METI%29+official+forecast+for+2036+electricity+demand. 200
+2026-12-23 22:30:59,911 [INFO] primp: response: https://www.mojeek.com/search?q=Locate+Japan+Electric+Power+Company+or+Ministry+of+Economy%2C+Trade+and+Industry+%28METI%29+official+forecast+for+2036+electricity+demand. 200
+2026-12-23 22:31:00,563 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 22:31:00,881 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 22:31:01,183 [INFO] primp: response: https://search.brave.com/search?q=Locate+Japan+Electric+Power+Company+or+Ministry+of+Economy%2C+Trade+and+Industry+%28METI%29+official+forecast+for+2036+electricity+demand.&source=web 429
+2026-12-23 22:31:01,651 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 22:31:01,675 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:31:08,304 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:31:38,232 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:31:38,235 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:31:38,252 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:32:07,392 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=%5B%27Japan+total+electricity+consumption+2023+TWh%27%2C+%27Japan+electricity+demand+forecast+2036%27%2C+%27%E6%97%A5%E6%9C%AC+2036+%E5%B9%B4+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC%27%5D&limit=1 200
+2026-12-23 22:32:07,747 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%5B%27Japan%20total%20electricity%20consumption%202023%20TWh%27%2C%20%27Japan%20electricity%20demand%20forecast%202036%27%2C%20%27%E6%97%A5%E6%9C%AC%202036%20%E5%B9%B4%20%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%20%E4%BA%88%E6%B8%AC%27%5D 200
+2026-12-23 22:32:08,809 [INFO] primp: response: https://search.brave.com/search?q=%5B%27Japan+total+electricity+consumption+2023+TWh%27%2C+%27Japan+electricity+demand+forecast+2036%27%2C+%27%E6%97%A5%E6%9C%AC+2036+%E5%B9%B4+%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81+%E4%BA%88%E6%B8%AC%27%5D&source=web 200
+2026-12-23 22:32:08,854 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:32:08,858 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:32:08,873 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:32:58,389 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:32:58,393 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:32:58,403 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:33:47,834 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:34:19,646 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:34:19,650 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:34:19,658 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:34:42,040 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+sees+rise+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026-01-21&limit=1 200
+2026-12-23 22:34:42,259 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20sees%20rise%20power%20demand%20on%20data%20centre%20and%20chip%20growth%20grid%20monitor%20says%202026-01-21 200
+2026-12-23 22:34:43,201 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+sees+rise+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026-01-21 403
+2026-12-23 22:34:44,151 [INFO] primp: response: https://search.brave.com/search?q=Japan+sees+rise+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026-01-21&source=web 200
+2026-12-23 22:34:44,192 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:34:44,195 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:34:44,210 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:35:33,976 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:35:33,979 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:35:33,993 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:36:23,413 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:36:33,263 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:36:38,893 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:43:35,549 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 22:43:35,554 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 22:43:35,564 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 22:43:37,116 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:43:46,075 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:44:24,633 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:44:24,636 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:44:24,647 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:44:50,853 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:45:48,644 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:45:48,647 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:45:48,657 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:46:02,348 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+electricity+demand+2036+forecast+BloombergNEF+New+Energy+Outlook+2026+Japan&limit=1 200
+2026-12-23 22:46:02,538 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20electricity%20demand%202036%20forecast%20BloombergNEF%20New%20Energy%20Outlook%202026%20Japan 200
+2026-12-23 22:46:03,424 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+electricity+demand+2036+forecast+BloombergNEF+New+Energy+Outlook+2026+Japan 403
+2026-12-23 22:46:04,110 [INFO] primp: response: https://search.yahoo.com/search;_ylt=yaX8-NSeHkABEvIqhmcnPvoQ;_ylu=8qVNjJ2lcegCaU_v0JTTQFV1zOQZPQG-2kHcE-0oCNvUboA?p=Japan+electricity+demand+2036+forecast+BloombergNEF+New+Energy+Outlook+2026+Japan 200
+2026-12-23 22:46:05,257 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 22:46:05,408 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 22:46:05,667 [INFO] primp: response: https://search.brave.com/search?q=Japan+electricity+demand+2036+forecast+BloombergNEF+New+Energy+Outlook+2026+Japan&source=web 429
+2026-12-23 22:46:06,083 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 22:46:06,170 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:46:52,973 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:46:52,977 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:46:52,986 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:47:16,508 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:47:57,462 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:47:57,466 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:47:57,480 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:48:21,288 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+electricity+demand+2036+forecast&limit=1 200
+2026-12-23 22:48:21,554 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20electricity%20demand%202036%20forecast 200
+2026-12-23 22:48:22,141 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 22:48:22,442 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 22:48:22,678 [INFO] primp: response: https://search.brave.com/search?q=Japan+electricity+demand+2036+forecast&source=web 429
+2026-12-23 22:48:23,417 [INFO] primp: response: https://search.yahoo.com/search;_ylt=r1pdsiSLbUwlJjkAASko4yoa;_ylu=t8_dXEdgW8sY7vuaT03a7GkxPKSG5fjh5JC9M1XjXmpkOAM?p=Japan+electricity+demand+2036+forecast 200
+2026-12-23 22:48:24,038 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:48:24,041 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:48:24,053 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:48:41,741 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Search+for+%27BloombergNEF+New+Energy+Outlook+2026+Japan+electricity+demand%27&limit=1 200
+2026-12-23 22:48:41,963 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Search%20for%20%27BloombergNEF%20New%20Energy%20Outlook%202026%20Japan%20electricity%20demand%27 200
+2026-12-23 22:48:42,618 [INFO] primp: response: https://search.yahoo.com/search;_ylt=WS2Uyn1WtvFpuLrAxqh0KWkw;_ylu=o6bDCXzgTkzRouZWeer-XCa20kHLrYi21xQqzpnZCl86b0s?p=Search+for+%27BloombergNEF+New+Energy+Outlook+2026+Japan+electricity+demand%27 200
+2026-12-23 22:48:44,275 [INFO] primp: response: https://www.mojeek.com/search?q=Search+for+%27BloombergNEF+New+Energy+Outlook+2026+Japan+electricity+demand%27 403
+2026-12-23 22:48:44,733 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 22:48:44,885 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 22:48:45,276 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 22:48:45,552 [INFO] primp: response: https://search.brave.com/search?q=Search+for+%27BloombergNEF+New+Energy+Outlook+2026+Japan+electricity+demand%27&source=web 429
+2026-12-23 22:48:45,623 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:49:31,854 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:49:31,858 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:49:31,866 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:50:09,460 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+electricity+demand+2036+forecast+Reuters&limit=1 200
+2026-12-23 22:50:09,754 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20electricity%20demand%202036%20forecast%20Reuters 200
+2026-12-23 22:50:10,350 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 22:50:10,631 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 22:50:10,884 [INFO] primp: response: https://search.brave.com/search?q=Japan+electricity+demand+2036+forecast+Reuters&source=web 429
+2026-12-23 22:50:11,905 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+electricity+demand+2036+forecast+Reuters 200
+2026-12-23 22:50:12,222 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 22:50:12,957 [INFO] primp: response: https://search.yahoo.com/search;_ylt=1SUJVMFxi1sxI-qL5sBbEKnS;_ylu=mMEZTg-26dJAkTlXu4R1hYuFDeIJd3aZyIV_tvfhVDEU9wU?p=Japan+electricity+demand+2036+forecast+Reuters 200
+2026-12-23 22:50:13,647 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:50:13,650 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:50:13,661 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:50:35,507 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Search+Reuters+for+%27Japan%27+and+%272036%27+power+consumption+or+electricity+demand+to+locate+a+specific+total+demand+figure.&limit=1 200
+2026-12-23 22:50:35,933 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Search%20Reuters%20for%20%27Japan%27%20and%20%272036%27%20power%20consumption%20or%20electricity%20demand%20to%20locate%20a%20specific%20total%20demand%20figure. 200
+2026-12-23 22:50:36,254 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 22:50:37,164 [INFO] primp: response: https://www.mojeek.com/search?q=Search+Reuters+for+%27Japan%27+and+%272036%27+power+consumption+or+electricity+demand+to+locate+a+specific+total+demand+figure. 200
+2026-12-23 22:50:37,773 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 22:50:38,085 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 22:50:38,418 [INFO] primp: response: https://search.brave.com/search?q=Search+Reuters+for+%27Japan%27+and+%272036%27+power+consumption+or+electricity+demand+to+locate+a+specific+total+demand+figure.&source=web 429
+2026-12-23 22:50:39,243 [INFO] primp: response: https://search.yahoo.com/search;_ylt=cR1M2p3M0ZViYSogPacnMhJO;_ylu=FtaiGqVw3zGIfnRNpRjbLzo6WkkgIUGe2L8mgsaz4VHPTTM?p=Search+Reuters+for+%27Japan%27+and+%272036%27+power+consumption+or+electricity+demand+to+locate+a+specific+total+demand+figure. 200
+2026-12-23 22:50:39,956 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:50:53,780 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:50:53,783 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:50:53,797 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:51:17,225 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:51:17,227 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:51:17,237 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:51:30,869 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:51:41,411 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:51:50,105 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:52:02,617 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:52:02,620 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:52:02,630 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:52:24,457 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:52:31,608 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:52:49,597 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:53:16,582 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:53:16,585 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:53:16,595 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:53:35,634 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:54:26,303 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:54:26,306 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:54:26,324 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:54:47,169 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:54:47,172 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:54:47,182 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:55:03,521 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:55:42,555 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:55:42,558 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:55:42,573 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:56:01,513 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:57:16,806 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:57:16,810 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:57:16,822 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:57:49,759 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%5B%27Japan%20electricity%20demand%202036%20forecast%27%2C%20%27data%20centre%20consumption%20Japan%202036%27%5D 200
+2026-12-23 22:57:50,055 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=%5B%27Japan+electricity+demand+2036+forecast%27%2C+%27data+centre+consumption+Japan+2036%27%5D&limit=1 200
+2026-12-23 22:57:50,301 [INFO] primp: response: https://search.brave.com/search?q=%5B%27Japan+electricity+demand+2036+forecast%27%2C+%27data+centre+consumption+Japan+2036%27%5D&source=web 429
+2026-12-23 22:57:50,900 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 22:57:51,075 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 22:57:52,104 [INFO] primp: response: https://www.mojeek.com/search?q=%5B%27Japan+electricity+demand+2036+forecast%27%2C+%27data+centre+consumption+Japan+2036%27%5D 200
+2026-12-23 22:57:52,795 [INFO] primp: response: https://search.yahoo.com/search;_ylt=V5fxNFxzriX6j52iIN3SaN_u;_ylu=jaTK5mnmETaEFFR78XPdz6_i9oryikm_nk1vKDmT3QmrPp8?p=%5B%27Japan+electricity+demand+2036+forecast%27%2C+%27data+centre+consumption+Japan+2036%27%5D 200
+2026-12-23 22:57:53,482 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:57:53,485 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:57:53,500 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:58:34,588 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 22:59:58,688 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:59:58,691 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 22:59:58,705 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:00:31,437 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026&limit=1 200
+2026-12-23 23:00:31,654 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20sees%20rise%20in%20power%20demand%20on%20data%20centre%20and%20chip%20growth%20grid%20monitor%20says%202026 200
+2026-12-23 23:00:31,985 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:00:32,945 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:00:33,248 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:00:34,408 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026 403
+2026-12-23 23:00:35,062 [INFO] primp: response: https://search.yahoo.com/search;_ylt=vWBQ1Xr93tZZGdkWR33ZR4-j;_ylu=nHZlppPXvQ58x2FzLii3qy36gtGhekpGz18h1kb_MwchdfI?p=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026 200
+2026-12-23 23:00:36,032 [INFO] primp: response: https://search.brave.com/search?q=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026&source=web 429
+2026-12-23 23:00:36,345 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:01:57,198 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:01:57,202 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:01:57,219 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:02:34,473 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20electricity%20demand%202036%20Reuters 200
+2026-12-23 23:02:34,691 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+electricity+demand+2036+Reuters&limit=1 200
+2026-12-23 23:02:35,051 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:02:35,810 [INFO] primp: response: https://search.yahoo.com/search;_ylt=4PK1CZ3ZwqJRm8z-uHtivtlO;_ylu=i7YD6o5CrOF-ul8GHrJG-Y1xpgt5Y0gh5Gleqw0bQ3lBQsE?p=Japan+electricity+demand+2036+Reuters 200
+2026-12-23 23:02:37,533 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+electricity+demand+2036+Reuters 200
+2026-12-23 23:02:37,773 [INFO] primp: response: https://search.brave.com/search?q=Japan+electricity+demand+2036+Reuters&source=web 429
+2026-12-23 23:02:38,691 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:02:38,992 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:02:39,286 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:02:39,289 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:02:39,304 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:02:53,159 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:03:47,341 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:03:47,345 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:03:47,360 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:04:12,849 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:04:12,854 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:04:12,861 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:04:29,515 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:05:28,665 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:05:28,669 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:05:28,686 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:05:51,266 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:05:55,049 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:05:55,053 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:05:55,069 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:06:15,015 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:07:13,036 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:07:13,038 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:07:13,049 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:07:21,737 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:07:21,741 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:07:21,752 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:07:55,458 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026-01-21&limit=1 200
+2026-12-23 23:07:55,650 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20sees%20rise%20in%20power%20demand%20on%20data%20centre%20and%20chip%20growth%20grid%20monitor%20says%202026-01-21 200
+2026-12-23 23:07:56,305 [INFO] primp: response: https://search.yahoo.com/search;_ylt=5jCPuTs_mJytXhgYhdsXzAwy;_ylu=JHG_AtE2ESUbD6uslq-T36qcjCsiV-v4Wc1vvyoMtHJ7INE?p=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026-01-21 200
+2026-12-23 23:07:57,459 [INFO] primp: response: https://search.brave.com/search?q=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026-01-21&source=web 429
+2026-12-23 23:07:57,885 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:07:58,780 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:07:59,086 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:08:00,055 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+grid+monitor+says+2026-01-21 403
+2026-12-23 23:08:00,359 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:09:08,592 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:09:08,598 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:09:08,609 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:09:32,865 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:09:34,643 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:09:34,646 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:09:34,662 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:09:52,634 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:10:51,352 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:10:51,356 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:10:51,370 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:11:22,564 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%5B%27Japan%20electricity%20demand%202036%20Reuters%27%5D 200
+2026-12-23 23:11:22,894 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=%5B%27Japan+electricity+demand+2036+Reuters%27%5D&limit=1 200
+2026-12-23 23:11:23,396 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:11:23,558 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:11:23,938 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:11:24,224 [INFO] primp: response: https://search.brave.com/search?q=%5B%27Japan+electricity+demand+2036+Reuters%27%5D&source=web 429
+2026-12-23 23:11:24,983 [INFO] primp: response: https://search.yahoo.com/search;_ylt=XvLAFbNlumuK3kRR1e6emNxm;_ylu=hY6EN8nh6VczjuQA1hBIsDlOqrn1vP4rY59accNkSfSrMLQ?p=%5B%27Japan+electricity+demand+2036+Reuters%27%5D 200
+2026-12-23 23:11:25,972 [INFO] primp: response: https://www.mojeek.com/search?q=%5B%27Japan+electricity+demand+2036+Reuters%27%5D 200
+2026-12-23 23:11:26,011 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:12:06,275 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:12:06,280 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:12:06,289 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:12:41,264 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:12:41,267 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:12:41,277 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:13:08,945 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:13:15,365 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:13:48,542 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:13:48,552 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:13:48,581 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:14:27,699 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+electricity+demand+forecast+2036+site%3Aeneken.ieej.or.jp&limit=1 200
+2026-12-23 23:14:27,939 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20electricity%20demand%20forecast%202036%20site%3Aeneken.ieej.or.jp 200
+2026-12-23 23:14:28,262 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:14:28,562 [INFO] primp: response: https://search.brave.com/search?q=Japan+electricity+demand+forecast+2036+site%3Aeneken.ieej.or.jp&source=web 429
+2026-12-23 23:14:29,248 [INFO] primp: response: https://search.yahoo.com/search;_ylt=7x7teHYeSMm62LHbqswitDNs;_ylu=PrTK3ai7aX60xVRG6Qo_UCkvOVWUIRcYNfQ5n_clb4Vzzs8?p=Japan+electricity+demand+forecast+2036+site%3Aeneken.ieej.or.jp 200
+2026-12-23 23:14:30,863 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+electricity+demand+forecast+2036+site%3Aeneken.ieej.or.jp 200
+2026-12-23 23:14:31,286 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:14:31,428 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:14:31,470 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:15:29,629 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:15:29,632 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:15:29,643 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:15:54,272 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:15:54,275 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:15:54,290 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:16:16,124 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:16:23,037 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:17:01,576 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:17:01,579 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:17:01,588 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:17:20,795 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:17:20,799 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:17:20,814 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:17:37,360 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:17:37,364 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:17:37,379 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:17:49,265 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:18:25,841 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:18:25,845 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:18:25,852 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:19:09,666 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20sees%20rise%20in%20power%20demand%20on%20data%20centre%20and%20chip%20growth 200
+2026-12-23 23:19:09,886 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth&limit=1 200
+2026-12-23 23:19:10,188 [INFO] primp: response: https://search.brave.com/search?q=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth&source=web 429
+2026-12-23 23:19:10,903 [INFO] primp: response: https://search.yahoo.com/search;_ylt=8KY_XW-GGe7aPPM2YfBvCICw;_ylu=RjushPdycRzX2fSfJ29rbecu2vHxVOzvg5VtSgz0VnUkrWQ?p=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth 200
+2026-12-23 23:19:12,754 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth 200
+2026-12-23 23:19:13,659 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:19:13,968 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:19:14,330 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:19:14,641 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:19:29,736 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:20:23,068 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:20:23,072 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:20:23,083 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:20:45,416 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+Reuters+2026-01-21&limit=1 200
+2026-12-23 23:20:45,631 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20sees%20rise%20in%20power%20demand%20on%20data%20centre%20and%20chip%20growth%20Reuters%202026-01-21 200
+2026-12-23 23:20:46,125 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:20:46,281 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:20:46,959 [INFO] primp: response: https://search.yahoo.com/search;_ylt=gFyUuULgTaC3IxLTRDvB8Ocz;_ylu=0O7EpkTA6A9FUGq76YffthBE8nLK6rnUUjzpLFyrTsAiNis?p=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+Reuters+2026-01-21 200
+2026-12-23 23:20:48,629 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+Reuters+2026-01-21 403
+2026-12-23 23:20:48,878 [INFO] primp: response: https://search.brave.com/search?q=Japan+sees+rise+in+power+demand+on+data+centre+and+chip+growth+Reuters+2026-01-21&source=web 429
+2026-12-23 23:20:49,235 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:20:49,342 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:20:49,346 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:20:49,354 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:21:02,751 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:21:52,917 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:21:52,920 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:21:52,929 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:22:20,316 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:22:20,319 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:22:20,328 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:22:34,736 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:23:25,102 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:23:25,105 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:23:25,115 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:23:53,534 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:24:32,578 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:24:32,582 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:24:32,597 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:24:57,152 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+electricity+demand+2036+forecast+BBC&limit=1 200
+2026-12-23 23:24:57,515 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20electricity%20demand%202036%20forecast%20BBC 200
+2026-12-23 23:24:58,226 [INFO] primp: response: https://search.yahoo.com/search;_ylt=K912bsGfNcC5IjCCPLm_tz9n;_ylu=PPVH5QvKy_syhWOR7Rb9gsN9LNAn8acEQkuDDiNyzfkdSe8?p=Japan+electricity+demand+2036+forecast+BBC 200
+2026-12-23 23:24:59,117 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:24:59,414 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:24:59,682 [INFO] primp: response: https://search.brave.com/search?q=Japan+electricity+demand+2036+forecast+BBC&source=web 429
+2026-12-23 23:25:00,700 [INFO] primp: response: https://www.mojeek.com/search?q=Japan+electricity+demand+2036+forecast+BBC 200
+2026-12-23 23:25:01,007 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:25:01,119 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:25:14,675 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:25:55,040 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:25:55,044 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:25:55,060 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:26:12,612 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:26:12,617 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:26:12,626 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:26:25,281 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:26:40,108 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:26:40,112 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:26:40,121 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:27:21,688 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=Japan+electricity+demand+2036+IEA+forecast&limit=1 200
+2026-12-23 23:27:21,946 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Japan%20electricity%20demand%202036%20IEA%20forecast 200
+2026-12-23 23:27:22,631 [INFO] primp: response: https://search.yahoo.com/search;_ylt=YvgNnNlMkFzMPaCCYb11qr37;_ylu=d-RBrmQnhW0-dBpVnah0jx0EkulAHHBnrAmK-lm_uzdM-Kc?p=Japan+electricity+demand+2036+IEA+forecast 200
+2026-12-23 23:27:23,353 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:27:23,357 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:27:23,372 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:27:43,103 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:28:23,480 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:28:23,483 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:28:23,494 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:28:33,949 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:28:33,958 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:28:33,965 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:28:58,983 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=IEA%20Japan%20electricity%20demand%202036%20forecast 200
+2026-12-23 23:28:59,176 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=IEA+Japan+electricity+demand+2036+forecast&limit=1 200
+2026-12-23 23:29:00,163 [INFO] primp: response: https://www.mojeek.com/search?q=IEA+Japan+electricity+demand+2036+forecast 200
+2026-12-23 23:29:00,739 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:29:01,035 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:29:01,374 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:29:02,130 [INFO] primp: response: https://search.yahoo.com/search;_ylt=ZTe0DDkzvfOf2mVf5KaneDRK;_ylu=HYpMV0A-AMKtJHNXqfF0jLlS_mSYcOAr5MQvupLE-hc6s_k?p=IEA+Japan+electricity+demand+2036+forecast 200
+2026-12-23 23:29:02,759 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:29:02,762 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:29:02,771 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:29:25,439 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:30:05,541 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:30:05,545 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:30:05,555 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:30:28,260 [INFO] primp: response: https://grokipedia.com/api/typeahead?query=IEA+Japan+electricity+demand+2036&limit=1 200
+2026-12-23 23:30:28,595 [INFO] primp: response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=IEA%20Japan%20electricity%20demand%202036 200
+2026-12-23 23:30:29,524 [INFO] primp: response: https://www.mojeek.com/search?q=IEA+Japan+electricity+demand+2036 200
+2026-12-23 23:30:30,420 [INFO] primp: response: https://www.startpage.com/ 200
+2026-12-23 23:30:30,718 [INFO] primp: response: https://www.startpage.com/sp/search 200
+2026-12-23 23:30:31,022 [INFO] primp: response: https://html.duckduckgo.com/html/ 202
+2026-12-23 23:30:31,328 [INFO] primp: response: https://search.brave.com/search?q=IEA+Japan+electricity+demand+2036&source=web 429
+2026-12-23 23:30:32,053 [INFO] primp: response: https://search.yahoo.com/search;_ylt=UidL6ISV9w-XvvuweGqtLayy;_ylu=ormGl-v--a-VVUWLGrrW-To32X92jbjZ2c3EjN_7egIRJL8?p=IEA+Japan+electricity+demand+2036 200
+2026-12-23 23:30:33,196 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:30:48,453 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:31:14,480 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:31:14,484 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:31:14,493 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:31:55,877 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:32:02,409 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:32:11,427 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:32:11,431 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:32:11,438 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:32:17,024 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:32:17,030 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:32:17,042 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:32:50,640 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:32:50,660 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:32:50,682 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:33:02,250 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:33:08,054 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:33:24,225 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:33:24,229 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:33:24,243 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:33:45,300 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:33:45,303 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:33:45,315 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:34:02,257 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:34:02,260 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:34:02,272 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:34:18,213 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:34:21,424 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:34:58,997 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:34:59,017 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:34:59,026 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:35:25,986 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:35:27,753 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:35:27,756 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:35:27,766 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:36:18,397 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:36:18,407 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:36:18,417 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:37:08,346 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:38:11,807 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:38:11,810 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:38:11,825 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:38:43,890 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:38:48,711 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:38:48,714 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:38:48,732 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:39:14,666 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:40:24,927 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:40:24,930 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:40:24,946 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:41:08,786 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:41:09,594 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:41:09,597 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:41:09,606 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:41:39,948 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:41:57,159 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:42:40,583 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:42:40,587 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:42:40,598 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:43:13,573 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:44:59,391 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:44:59,395 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:44:59,447 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:45:26,916 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:45:41,064 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:45:55,306 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:46:52,673 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:46:52,676 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:46:52,692 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:47:26,492 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:47:29,280 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:47:29,283 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:47:29,299 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:47:55,790 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:48:10,230 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:48:27,701 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:48:27,704 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:48:27,720 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:48:51,005 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:48:51,008 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:48:51,023 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:49:04,092 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:49:25,622 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:49:54,206 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:54:02,835 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 23:54:02,840 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 23:54:02,844 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 23:54:04,553 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:54:13,818 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:54:36,887 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:54:58,358 [INFO] httpx: HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2026-12-23 23:54:58,363 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v1/models "HTTP/1.1 200 OK"
+2026-12-23 23:54:58,373 [INFO] httpx: HTTP Request: GET http://localhost:1234/api/v0/models "HTTP/1.1 200 OK"
+2026-12-23 23:54:59,585 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:55:17,737 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:55:30,568 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:55:30,571 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:55:30,586 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:56:13,828 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:56:13,831 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:56:13,846 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:56:44,675 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:56:49,792 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:57:43,662 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:57:43,665 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:57:43,676 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:58:21,581 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-23 23:59:57,423 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:59:57,427 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-23 23:59:57,446 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:00:15,385 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:01:29,815 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:01:29,821 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:01:29,830 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:02:11,298 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:03:59,113 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:03:59,116 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:03:59,132 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:04:21,330 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:04:21,334 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:04:21,344 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:04:43,809 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:05:34,809 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:05:34,812 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:05:34,824 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:06:06,917 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:06:08,840 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:06:08,844 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-24 00:06:08,854 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:06:47,901 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:06:58,410 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:07:09,139 [INFO] httpx2: HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 00:08:12,737 [INFO] root: Window closed event received
+2026-12-24 00:08:12,738 [INFO] root: Shutting down embedded server on http://127.0.0.1:8000
+2026-12-24 00:08:12,763 [INFO] uvicorn.error: Shutting down
+2026-12-24 00:08:15,330 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-24 00:08:15,331 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-24 00:08:15,331 [INFO] uvicorn.error: Finished server process [32076]

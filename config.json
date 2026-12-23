@@ -1,0 +1,6 @@
+{
+  "main_model": "__NONE__",
+  "supervisor_model": "d1-2b",
+  "coder_model": "lfm-3-coder-claude-distill@q2_k",
+  "standard_model": "liquidai/lfm3-1.7b"
+}
